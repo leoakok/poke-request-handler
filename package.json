@@ -1,0 +1,25 @@
+{
+  "name": "poke-request-handler",
+  "version": "1.0.0",
+  "description": "Outbound Poke SDK client with inbound local webhook handler",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test:smoke": "ts-node src/smoke.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1",
+    "poke": "^0.4.2"
+  }
+}

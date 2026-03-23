@@ -1,0 +1,4 @@
+node_modules
+dist
+.env
+# API key file lives at ~/.poketui.json (home directory, not this repo)
